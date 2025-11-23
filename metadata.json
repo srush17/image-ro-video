@@ -1,0 +1,8 @@
+{
+  "name": "Copy of SrushSidTriv Vision",
+  "description": "Final Year Project: Realistic Image-to-Video Generation using AI. Created by Srushti, Siddhi, and Triveni.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
